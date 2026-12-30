@@ -1,0 +1,29 @@
+Data Binding
+--------------------
+Data Binding means it  is a process of access the data from 
+data source(variables,array,objects,api) render on the ui.
+
+In js and jquery you want implement the data Binding you have use
+lot of dom methods and properties.
+
+
+<p id="p1"></p>
+
+let msg="good night";
+document.getElementById("p1").innerText=msg;
+
+But in react data binding is managed only by binding expression that 
+is :"{}"
+
+let name="hello";
+<p>{name}</p>
+
+Data binding is divided into two types
+
+1.one-way binding
+2.two-way binding
+
+one-way binding:it means access the data from data source render on the ui.
+two-way binding:it means access the data from data source render on the ui
+ it identify the changes on the ui updated to data source.
+ 
